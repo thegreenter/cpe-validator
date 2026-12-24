@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Greenter\Validator\Xml;
+namespace Greenter\CpeValidator\Xml;
 
 use function preg_match;
 

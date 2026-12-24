@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Tests\Greenter\Validator\Parser;
+namespace Tests\Greenter\CpeValidator\Parser;
 
-use Greenter\Validator\Entity\ErrorLevel;
-use Greenter\Validator\Parser\ErrorResultParser;
+use Greenter\CpeValidator\Entity\ErrorLevel;
+use Greenter\CpeValidator\Parser\ErrorResultParser;
 use PHPUnit\Framework\TestCase;
 
 class ErrorResultParserTest extends TestCase

@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace Tests\Greenter\Validator\Factory;
+namespace Tests\Greenter\CpeValidator\Factory;
 
-use Greenter\Validator\Parser\ErrorResultParser;
-use Greenter\Validator\Resolver\XmlTypeResolver;
-use Greenter\Validator\Resolver\XslPathResolver;
-use Greenter\Validator\Xml\CpeValidator;
-use Greenter\Validator\Xml\XslValidator;
+use Greenter\CpeValidator\Parser\ErrorResultParser;
+use Greenter\CpeValidator\Resolver\XmlTypeResolver;
+use Greenter\CpeValidator\Resolver\XslPathResolver;
+use Greenter\CpeValidator\Xml\CpeValidator;
+use Greenter\CpeValidator\Xml\XslValidator;
 
 class CpeValidatorFactory
 {

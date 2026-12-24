@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Greenter\Validator\Parser;
+namespace Greenter\CpeValidator\Parser;
 
-use Greenter\Validator\Entity\CpeError;
+use Greenter\CpeValidator\Entity\CpeError;
 
 interface ResultParserInterface
 {

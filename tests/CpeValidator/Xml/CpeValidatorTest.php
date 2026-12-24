@@ -2,16 +2,16 @@
 
 declare(strict_types=1);
 
-namespace Tests\Greenter\Validator\Xml;
+namespace Tests\Greenter\CpeValidator\Xml;
 
 use DOMDocument;
-use Greenter\Validator\Resolver\TypeResolverInterface;
-use Greenter\Validator\Resolver\XslPathResolver;
-use Greenter\Validator\Xml\CpeValidator;
-use Greenter\Validator\Entity\ErrorLevel;
-use Greenter\Validator\Xml\XslValidatorInterface;
+use Greenter\CpeValidator\Resolver\TypeResolverInterface;
+use Greenter\CpeValidator\Resolver\XslPathResolver;
+use Greenter\CpeValidator\Xml\CpeValidator;
+use Greenter\CpeValidator\Entity\ErrorLevel;
+use Greenter\CpeValidator\Xml\XslValidatorInterface;
 use PHPUnit\Framework\TestCase;
-use Tests\Greenter\Validator\Factory\CpeValidatorFactory;
+use Tests\Greenter\CpeValidator\Factory\CpeValidatorFactory;
 
 class CpeValidatorTest extends TestCase
 {

@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Greenter\Validator\Xml;
+namespace Greenter\CpeValidator\Xml;
 
 use DOMDocument;
-use Greenter\Validator\Entity\CpeError;
+use Greenter\CpeValidator\Entity\CpeError;
 
 interface ValidatorInterface
 {

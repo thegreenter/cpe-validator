@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Greenter\Validator\Resolver;
+namespace Greenter\CpeValidator\Resolver;
 
-use Greenter\Validator\Entity\DocumentType;
+use Greenter\CpeValidator\Entity\DocumentType;
 
 class XslPathResolver implements RuleResolverInterface
 {

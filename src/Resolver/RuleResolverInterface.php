@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Greenter\Validator\Resolver;
+namespace Greenter\CpeValidator\Resolver;
 
 interface RuleResolverInterface
 {

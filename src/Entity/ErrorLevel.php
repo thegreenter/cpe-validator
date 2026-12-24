@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Greenter\Validator\Entity;
+namespace Greenter\CpeValidator\Entity;
 
 class ErrorLevel
 {

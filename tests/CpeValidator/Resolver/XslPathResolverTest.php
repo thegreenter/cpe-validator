@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Tests\Greenter\Validator\Resolver;
+namespace Tests\Greenter\CpeValidator\Resolver;
 
-use Greenter\Validator\Resolver\XslPathResolver;
+use Greenter\CpeValidator\Resolver\XslPathResolver;
 use PHPUnit\Framework\TestCase;
 
 class XslPathResolverTest extends TestCase
